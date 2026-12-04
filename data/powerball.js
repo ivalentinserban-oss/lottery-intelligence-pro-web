@@ -2,7 +2,7 @@
 globalThis.LOTTERY_DATA = globalThis.LOTTERY_DATA || {};
 globalThis.LOTTERY_DATA.powerball = {
  "game": "powerball",
- "generatedAt": "2026-12-03T16:30:12.259Z",
+ "generatedAt": "2026-12-04T21:58:19.749Z",
  "historyStart": "2006-10-01",
  "count": 2381,
  "first": "2006-10-04",
@@ -15,9 +15,9 @@ globalThis.LOTTERY_DATA.powerball = {
  "rejected": [],
  "nextJackpot": {
   "amount": 95000000,
-  "cash": 40700000,
+  "cash": 40000000,
   "source": "powerball.com",
-  "asOf": "2026-12-03T05:31:25.878Z"
+  "asOf": "2026-12-04T21:58:19.747Z"
  },
  "sources": {
   "nc": {
