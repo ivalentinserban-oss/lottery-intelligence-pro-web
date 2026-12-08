@@ -2,47 +2,47 @@
 globalThis.LOTTERY_DATA = globalThis.LOTTERY_DATA || {};
 globalThis.LOTTERY_DATA.powerball = {
  "game": "powerball",
- "generatedAt": "2026-12-06T14:39:29.741Z",
+ "generatedAt": "2026-12-08T17:07:09.418Z",
  "historyStart": "2006-10-01",
- "count": 2382,
+ "count": 2383,
  "first": "2006-10-04",
- "last": "2026-12-05",
- "verifiedByTwoOrMore": 2382,
+ "last": "2026-12-07",
+ "verifiedByTwoOrMore": 2383,
  "singleSource": 0,
  "missingDates": [],
  "unexpectedDates": [],
  "conflicts": [],
  "rejected": [],
  "nextJackpot": {
-  "amount": 110000000,
-  "cash": 46300000,
+  "amount": 126000000,
+  "cash": 53000000,
   "source": "powerball.com",
-  "asOf": "2026-12-06T14:39:29.739Z"
+  "asOf": "2026-12-08T17:07:09.417Z"
  },
  "sources": {
   "nc": {
    "name": "North Carolina Education Lottery",
    "url": "https://nclottery.com/powerball-download",
    "ok": true,
-   "records": 2382,
+   "records": 2383,
    "first": "2006-10-04",
-   "last": "2026-12-05"
+   "last": "2026-12-07"
   },
   "ny": {
    "name": "New York Gaming Commission (data.ny.gov)",
    "url": "https://data.ny.gov/resource/d6yy-54nr.json?$limit=50000&$order=draw_date",
    "ok": true,
-   "records": 2034,
+   "records": 2035,
    "first": "2010-02-03",
-   "last": "2026-12-05"
+   "last": "2026-12-07"
   },
   "tx": {
    "name": "Texas Lottery",
    "url": "https://www.texaslottery.com/export/sites/lottery/Games/Powerball/Winning_Numbers/powerball.csv",
    "ok": true,
-   "records": 2034,
+   "records": 2035,
    "first": "2010-02-03",
-   "last": "2026-12-05"
+   "last": "2026-12-07"
   },
   "pb": {
    "name": "powerball.com winning-numbers file (Internet Archive copy)",
@@ -57,8 +57,8 @@ globalThis.LOTTERY_DATA.powerball = {
    "url": "https://www.powerball.com/previous-results?gc=powerball",
    "ok": true,
    "records": 30,
-   "first": "2026-09-28",
-   "last": "2026-12-05"
+   "first": "2026-09-30",
+   "last": "2026-12-07"
   }
  },
  "fields": [
@@ -2455,6 +2455,7 @@ globalThis.LOTTERY_DATA.powerball = {
 ["2026-11-28",1,25,38,44,67,2,3,50700000,"nc,ny,pbc,tx"],
 ["2026-11-30",1,4,32,51,68,23,2,62900000,"nc,ny,pbc,tx"],
 ["2026-12-02",1,28,34,39,44,16,4,77000000,"nc,ny,pbc,tx"],
-["2026-12-05",3,8,36,38,44,7,2,99100000,"nc,ny,pbc,tx"]
+["2026-12-05",3,8,36,38,44,7,2,99100000,"nc,ny,pbc,tx"],
+["2026-12-07",3,6,19,60,69,19,3,113000000,"nc,ny,pbc,tx"]
  ]
 };
