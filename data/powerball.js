@@ -2,7 +2,7 @@
 globalThis.LOTTERY_DATA = globalThis.LOTTERY_DATA || {};
 globalThis.LOTTERY_DATA.powerball = {
  "game": "powerball",
- "generatedAt": "2026-12-08T17:07:09.418Z",
+ "generatedAt": "2026-12-09T00:40:08.594Z",
  "historyStart": "2006-10-01",
  "count": 2383,
  "first": "2006-10-04",
@@ -47,10 +47,11 @@ globalThis.LOTTERY_DATA.powerball = {
   "pb": {
    "name": "powerball.com winning-numbers file (Internet Archive copy)",
    "url": "https://web.archive.org/web/2016id_/http://www.powerball.com/powerball/winnums-text.txt",
-   "ok": true,
+   "ok": false,
    "records": 1058,
    "first": "2006-10-04",
-   "last": "2016-11-19"
+   "last": "2016-11-19",
+   "error": "HTTP 429"
   },
   "pbc": {
    "name": "powerball.com previous results",
