@@ -2,7 +2,7 @@
 globalThis.LOTTERY_DATA = globalThis.LOTTERY_DATA || {};
 globalThis.LOTTERY_DATA.powerball = {
  "game": "powerball",
- "generatedAt": "2026-12-10T05:00:24.016Z",
+ "generatedAt": "2026-12-10T21:17:06.587Z",
  "historyStart": "2006-10-01",
  "count": 2384,
  "first": "2006-10-04",
@@ -24,17 +24,17 @@ globalThis.LOTTERY_DATA.powerball = {
    "name": "North Carolina Education Lottery",
    "url": "https://nclottery.com/powerball-download",
    "ok": true,
-   "records": 2383,
+   "records": 2384,
    "first": "2006-10-04",
-   "last": "2026-12-07"
+   "last": "2026-12-09"
   },
   "ny": {
    "name": "New York Gaming Commission (data.ny.gov)",
    "url": "https://data.ny.gov/resource/d6yy-54nr.json?$limit=50000&$order=draw_date",
    "ok": true,
-   "records": 2035,
+   "records": 2036,
    "first": "2010-02-03",
-   "last": "2026-12-07"
+   "last": "2026-12-09"
   },
   "tx": {
    "name": "Texas Lottery",
@@ -2458,6 +2458,6 @@ globalThis.LOTTERY_DATA.powerball = {
 ["2026-12-02",1,28,34,39,44,16,4,77000000,"nc,ny,pbc,tx"],
 ["2026-12-05",3,8,36,38,44,7,2,99100000,"nc,ny,pbc,tx"],
 ["2026-12-07",3,6,19,60,69,19,3,113000000,"nc,ny,pbc,tx"],
-["2026-12-09",11,19,46,47,60,5,2,null,"pbc,tx"]
+["2026-12-09",11,19,46,47,60,5,2,128000000,"nc,ny,pbc,tx"]
  ]
 };
