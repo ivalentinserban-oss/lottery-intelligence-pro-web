@@ -2,22 +2,22 @@
 globalThis.LOTTERY_DATA = globalThis.LOTTERY_DATA || {};
 globalThis.LOTTERY_DATA.powerball = {
  "game": "powerball",
- "generatedAt": "2026-12-09T00:40:08.594Z",
+ "generatedAt": "2026-12-10T05:00:24.016Z",
  "historyStart": "2006-10-01",
- "count": 2383,
+ "count": 2384,
  "first": "2006-10-04",
- "last": "2026-12-07",
- "verifiedByTwoOrMore": 2383,
+ "last": "2026-12-09",
+ "verifiedByTwoOrMore": 2384,
  "singleSource": 0,
  "missingDates": [],
  "unexpectedDates": [],
  "conflicts": [],
  "rejected": [],
  "nextJackpot": {
-  "amount": 126000000,
-  "cash": 53000000,
+  "amount": 20000000,
+  "cash": 8400000,
   "source": "powerball.com",
-  "asOf": "2026-12-08T17:07:09.417Z"
+  "asOf": "2026-12-10T05:00:24.014Z"
  },
  "sources": {
   "nc": {
@@ -40,9 +40,9 @@ globalThis.LOTTERY_DATA.powerball = {
    "name": "Texas Lottery",
    "url": "https://www.texaslottery.com/export/sites/lottery/Games/Powerball/Winning_Numbers/powerball.csv",
    "ok": true,
-   "records": 2035,
+   "records": 2036,
    "first": "2010-02-03",
-   "last": "2026-12-07"
+   "last": "2026-12-09"
   },
   "pb": {
    "name": "powerball.com winning-numbers file (Internet Archive copy)",
@@ -58,8 +58,8 @@ globalThis.LOTTERY_DATA.powerball = {
    "url": "https://www.powerball.com/previous-results?gc=powerball",
    "ok": true,
    "records": 30,
-   "first": "2026-09-30",
-   "last": "2026-12-07"
+   "first": "2026-10-03",
+   "last": "2026-12-09"
   }
  },
  "fields": [
@@ -2457,6 +2457,7 @@ globalThis.LOTTERY_DATA.powerball = {
 ["2026-11-30",1,4,32,51,68,23,2,62900000,"nc,ny,pbc,tx"],
 ["2026-12-02",1,28,34,39,44,16,4,77000000,"nc,ny,pbc,tx"],
 ["2026-12-05",3,8,36,38,44,7,2,99100000,"nc,ny,pbc,tx"],
-["2026-12-07",3,6,19,60,69,19,3,113000000,"nc,ny,pbc,tx"]
+["2026-12-07",3,6,19,60,69,19,3,113000000,"nc,ny,pbc,tx"],
+["2026-12-09",11,19,46,47,60,5,2,null,"pbc,tx"]
  ]
 };
