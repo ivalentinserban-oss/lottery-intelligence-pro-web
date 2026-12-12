@@ -2,12 +2,12 @@
 globalThis.LOTTERY_DATA = globalThis.LOTTERY_DATA || {};
 globalThis.LOTTERY_DATA.megamillions = {
  "game": "megamillions",
- "generatedAt": "2026-12-09T19:22:13.549Z",
+ "generatedAt": "2026-12-12T07:02:35.571Z",
  "historyStart": "2006-10-01",
- "count": 2107,
+ "count": 2108,
  "first": "2006-10-03",
- "last": "2026-12-08",
- "verifiedByTwoOrMore": 2107,
+ "last": "2026-12-11",
+ "verifiedByTwoOrMore": 2108,
  "singleSource": 0,
  "missingDates": [],
  "unexpectedDates": [],
@@ -29,10 +29,10 @@ globalThis.LOTTERY_DATA.megamillions = {
  ],
  "rejected": [],
  "nextJackpot": {
-  "amount": 50000000,
-  "cash": 20900000,
+  "amount": 60000000,
+  "cash": 25400000,
   "source": "megamillions.com",
-  "asOf": "2026-12-09T19:22:13.547Z"
+  "asOf": "2026-12-12T07:02:35.570Z"
  },
  "sources": {
   "ny": {
@@ -47,25 +47,25 @@ globalThis.LOTTERY_DATA.megamillions = {
    "name": "Texas Lottery",
    "url": "https://www.texaslottery.com/export/sites/lottery/Games/Mega_Millions/Winning_Numbers/megamillions.csv",
    "ok": true,
-   "records": 2107,
+   "records": 2108,
    "first": "2006-10-03",
-   "last": "2026-12-08"
+   "last": "2026-12-11"
   },
   "nc": {
    "name": "North Carolina Education Lottery",
    "url": "https://nclottery.com/mega-millions-download",
    "ok": true,
-   "records": 1759,
+   "records": 1760,
    "first": "2010-02-02",
-   "last": "2026-12-08"
+   "last": "2026-12-11"
   },
   "mm": {
    "name": "megamillions.com latest drawing",
    "url": "https://www.megamillions.com/cmspages/utilservice.asmx/GetLatestDrawData",
    "ok": true,
    "records": 1,
-   "first": "2026-12-08",
-   "last": "2026-12-08"
+   "first": "2026-12-11",
+   "last": "2026-12-11"
   }
  },
  "fields": [
@@ -2187,6 +2187,7 @@ globalThis.LOTTERY_DATA.megamillions = {
 ["2026-11-27",8,16,18,33,48,19,null,673000000,"mm,nc,ny,tx"],
 ["2026-12-01",11,26,29,31,52,10,null,700000000,"mm,nc,ny,tx"],
 ["2026-12-04",10,17,23,33,49,13,null,734000000,"mm,nc,ny,tx"],
-["2026-12-08",29,32,42,45,57,15,null,781000000,"mm,nc,ny,tx"]
+["2026-12-08",29,32,42,45,57,15,null,781000000,"mm,nc,ny,tx"],
+["2026-12-11",10,19,33,40,41,1,null,50000000,"mm,nc,tx"]
  ]
 };
