@@ -2,7 +2,7 @@
 globalThis.LOTTERY_DATA = globalThis.LOTTERY_DATA || {};
 globalThis.LOTTERY_DATA.megamillions = {
  "game": "megamillions",
- "generatedAt": "2026-12-12T07:02:35.571Z",
+ "generatedAt": "2026-12-12T20:59:40.880Z",
  "historyStart": "2006-10-01",
  "count": 2108,
  "first": "2006-10-03",
@@ -39,9 +39,9 @@ globalThis.LOTTERY_DATA.megamillions = {
    "name": "New York Gaming Commission (data.ny.gov)",
    "url": "https://data.ny.gov/resource/5xaw-6ayf.json?$limit=50000&$order=draw_date",
    "ok": true,
-   "records": 2107,
+   "records": 2108,
    "first": "2006-10-03",
-   "last": "2026-12-08"
+   "last": "2026-12-11"
   },
   "tx": {
    "name": "Texas Lottery",
@@ -2188,6 +2188,6 @@ globalThis.LOTTERY_DATA.megamillions = {
 ["2026-12-01",11,26,29,31,52,10,null,700000000,"mm,nc,ny,tx"],
 ["2026-12-04",10,17,23,33,49,13,null,734000000,"mm,nc,ny,tx"],
 ["2026-12-08",29,32,42,45,57,15,null,781000000,"mm,nc,ny,tx"],
-["2026-12-11",10,19,33,40,41,1,null,50000000,"mm,nc,tx"]
+["2026-12-11",10,19,33,40,41,1,null,50000000,"mm,nc,ny,tx"]
  ]
 };
