@@ -2,7 +2,7 @@
 globalThis.LOTTERY_DATA = globalThis.LOTTERY_DATA || {};
 globalThis.LOTTERY_DATA.powerball = {
  "game": "powerball",
- "generatedAt": "2026-12-13T05:35:50.174Z",
+ "generatedAt": "2026-12-13T20:17:10.581Z",
  "historyStart": "2006-10-01",
  "count": 2385,
  "first": "2006-10-04",
@@ -32,9 +32,9 @@ globalThis.LOTTERY_DATA.powerball = {
    "name": "New York Gaming Commission (data.ny.gov)",
    "url": "https://data.ny.gov/resource/d6yy-54nr.json?$limit=50000&$order=draw_date",
    "ok": true,
-   "records": 2036,
+   "records": 2037,
    "first": "2010-02-03",
-   "last": "2026-12-09"
+   "last": "2026-12-12"
   },
   "tx": {
    "name": "Texas Lottery",
@@ -2459,6 +2459,6 @@ globalThis.LOTTERY_DATA.powerball = {
 ["2026-12-05",3,8,36,38,44,7,2,99100000,"nc,ny,pbc,tx"],
 ["2026-12-07",3,6,19,60,69,19,3,113000000,"nc,ny,pbc,tx"],
 ["2026-12-09",11,19,46,47,60,5,2,128000000,"nc,ny,pbc,tx"],
-["2026-12-12",19,33,51,54,55,25,2,20000000,"nc,pbc,tx"]
+["2026-12-12",19,33,51,54,55,25,2,20000000,"nc,ny,pbc,tx"]
  ]
 };
