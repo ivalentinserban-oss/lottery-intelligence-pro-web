@@ -2,7 +2,7 @@
 globalThis.LOTTERY_DATA = globalThis.LOTTERY_DATA || {};
 globalThis.LOTTERY_DATA.powerball = {
  "game": "powerball",
- "generatedAt": "2026-12-29T13:54:45.156Z",
+ "generatedAt": "2026-12-30T13:06:58.203Z",
  "historyStart": "2006-10-01",
  "count": 2392,
  "first": "2006-10-04",
@@ -51,7 +51,7 @@ globalThis.LOTTERY_DATA.powerball = {
    "records": 1058,
    "first": "2006-10-04",
    "last": "2016-11-19",
-   "error": "HTTP 429"
+   "error": "fetch failed"
   },
   "pbc": {
    "name": "powerball.com previous results",
