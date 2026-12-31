@@ -2,47 +2,47 @@
 globalThis.LOTTERY_DATA = globalThis.LOTTERY_DATA || {};
 globalThis.LOTTERY_DATA.powerball = {
  "game": "powerball",
- "generatedAt": "2026-12-30T13:06:58.203Z",
+ "generatedAt": "2026-12-31T13:26:26.065Z",
  "historyStart": "2006-10-01",
- "count": 2392,
+ "count": 2393,
  "first": "2006-10-04",
- "last": "2026-12-28",
- "verifiedByTwoOrMore": 2392,
+ "last": "2026-12-30",
+ "verifiedByTwoOrMore": 2393,
  "singleSource": 0,
  "missingDates": [],
  "unexpectedDates": [],
  "conflicts": [],
  "rejected": [],
  "nextJackpot": {
-  "amount": 146000000,
-  "cash": 61300000,
+  "amount": 165000000,
+  "cash": 69300000,
   "source": "powerball.com",
-  "asOf": "2026-12-29T13:54:45.153Z"
+  "asOf": "2026-12-31T13:26:26.063Z"
  },
  "sources": {
   "nc": {
    "name": "North Carolina Education Lottery",
    "url": "https://nclottery.com/powerball-download",
    "ok": true,
-   "records": 2392,
+   "records": 2393,
    "first": "2006-10-04",
-   "last": "2026-12-28"
+   "last": "2026-12-30"
   },
   "ny": {
    "name": "New York Gaming Commission (data.ny.gov)",
    "url": "https://data.ny.gov/resource/d6yy-54nr.json?$limit=50000&$order=draw_date",
    "ok": true,
-   "records": 2044,
+   "records": 2045,
    "first": "2010-02-03",
-   "last": "2026-12-28"
+   "last": "2026-12-30"
   },
   "tx": {
    "name": "Texas Lottery",
    "url": "https://www.texaslottery.com/export/sites/lottery/Games/Powerball/Winning_Numbers/powerball.csv",
    "ok": true,
-   "records": 2044,
+   "records": 2045,
    "first": "2010-02-03",
-   "last": "2026-12-28"
+   "last": "2026-12-30"
   },
   "pb": {
    "name": "powerball.com winning-numbers file (Internet Archive copy)",
@@ -51,15 +51,15 @@ globalThis.LOTTERY_DATA.powerball = {
    "records": 1058,
    "first": "2006-10-04",
    "last": "2016-11-19",
-   "error": "fetch failed"
+   "error": "HTTP 429"
   },
   "pbc": {
    "name": "powerball.com previous results",
    "url": "https://www.powerball.com/previous-results?gc=powerball",
    "ok": true,
    "records": 30,
-   "first": "2026-10-21",
-   "last": "2026-12-28"
+   "first": "2026-10-24",
+   "last": "2026-12-30"
   }
  },
  "fields": [
@@ -2466,6 +2466,7 @@ globalThis.LOTTERY_DATA.powerball = {
 ["2026-12-21",3,6,10,28,52,8,10,76600000,"nc,ny,pbc,tx"],
 ["2026-12-23",31,41,46,55,64,19,2,93800000,"nc,ny,pbc,tx"],
 ["2026-12-26",27,40,52,65,66,3,2,116400000,"nc,ny,pbc,tx"],
-["2026-12-28",12,39,40,43,53,18,2,129800000,"nc,ny,pbc,tx"]
+["2026-12-28",12,39,40,43,53,18,2,129800000,"nc,ny,pbc,tx"],
+["2026-12-30",8,11,22,30,58,10,3,146300000,"nc,ny,pbc,tx"]
  ]
 };
